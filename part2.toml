@@ -1,0 +1,45 @@
+[[rag]]
+
+task = "SO2设计要求"
+question = "脱硫吸收塔系统SO2浓度入口和出口要求如何？"
+# keyword = "脱硫吸收塔系统"
+
+[[rag]]
+
+task = "效率"
+question = "SO2脱除率"
+
+[[rag]]
+
+task = "工程范围"
+question = "项目的承包模式是？选项有EPC, EP"
+
+[[rag]]
+
+task = "开工时间"
+question = "脱硫系统开工时间"
+
+[[rag]]
+
+task = "时间"
+question = "具备通烟气条件的时间和通过168小时试运的时间"
+
+[[rag]]
+
+task = "评分权重"
+question = "本项目的评分权重构成"
+
+[[rag]]
+
+task = "合同税率与罚则"
+question = "合同税率和合同罚则的约定是什么？"
+
+[[rag]]
+
+task = "差异"
+question = "差异"
+
+[[rag]]
+
+task = "调试"
+question = "针对专利申报费、调试、DCS 调试、车辆冲洗台等，分别说明"

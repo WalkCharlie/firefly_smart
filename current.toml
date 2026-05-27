@@ -1,0 +1,39 @@
+name = "招标文件提示词"
+author = "汪博"
+
+
+[[rag]]
+
+task = "业主"
+question = "招标人是谁？" # formate as "query: instruction"
+# keyword = 
+# source = ""
+
+[[rag]]
+
+task = "地址"
+question = "项目地址是哪里？"
+# keyword = ""
+# source="标准"
+
+[[rag]]
+
+task = "SO2设计要求"
+question = "脱硫吸收塔系统入口SO2浓度要求如何？"
+# keyword = "脱硫吸收塔系统"
+
+[[rag]]
+
+task = "效率"
+question = "SO2脱除率"
+
+
+[[test]]
+
+task = ""
+question = "机组大小, 例如--×--MW"
+keyword = ""
+source = ""
+
+
+

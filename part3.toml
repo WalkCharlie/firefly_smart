@@ -1,0 +1,30 @@
+[[rag]]
+
+task = "硬化"
+question = "场地平整与硬化地坪工作范围"
+
+[[rag]]
+
+task = "重载地面"
+question = "石灰石粉停车区域地面的具体设计、施工和方案要求"
+
+[[rag]]
+
+task = "原烟道"
+question = "原烟道的设计和防腐要求"
+
+[[rag]]
+
+task = "净烟道"
+question = "净烟道的设计和防腐要求"
+
+[[rag]]
+
+task = "CEMS"
+question = "CEMS系统的供货、安装、调试、联网验收等要求？"
+
+
+[[rag]]
+
+task = "火灾报警系统"
+question = "火灾报警系统的供货要求"

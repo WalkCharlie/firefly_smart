@@ -1,0 +1,28 @@
+[ai.models]
+
+local = ["qwen3:8b", "qwen3.5:4b"]
+
+cloud = [
+    "THUDM/GLM-4-9B-0414",
+    "deepseek-ai/DeepSeek-V4-Flash",
+    "Qwen/Qwen3-8B",
+    "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+    "glm-4-flash",
+    "Qwen/Qwen3.5-4B",
+    "gemma4:e4b",
+    'gemma4:31b-cloud',
+]
+
+[ai.providers]
+
+[ai.providers.siliconflow]
+api_key =
+api_base = "https://api.siliconflow.cn/v1"
+
+[ai.providers.zhipu]
+api_key =
+api_base = "https://open.bigmodel.cn/api/paas/v4"
+
+# [ai.providers.ollama]
+# api_key = 
+# api_base = "http://localhost:11434/v1"

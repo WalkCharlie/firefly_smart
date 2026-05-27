@@ -1,0 +1,22 @@
+[project]
+name = "firefly-docsense"
+version = "0.1.1"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "jieba-next>=1.0.0b2",
+    "lancedb>=0.30.2",
+    "marimo[recommended]>=0.22.0",
+    "ollama>=0.6.1",
+    "pandas>=3.0.2",
+    "pydantic-ai-slim>=1.77.0",
+    "unstructured[docx]>=0.22.12",
+]
+
+[project.gui-scripts]
+docsense = "firefly_docsense:main"
+
+[build-system]
+requires = ["uv_build>=0.9.26,<0.10.0"]
+build-backend = "uv_build"

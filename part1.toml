@@ -1,0 +1,23 @@
+
+[[rag]]
+
+task = "业主"
+question = "第一招标人" # formate as "query: instruction"
+# keyword = 
+# source = ""
+
+[[rag]]
+
+task = "地址"
+question = "项目地址是哪里？"
+# keyword = ""
+# source="标准"
+
+[[rag]]
+task = "机组大小"
+question = "招标项目是多少 MW: 项目规模"
+
+[[rag]]
+
+task = "烟气量"
+question = "脱硫系统入口 标态、湿基烟气量是多少？"
